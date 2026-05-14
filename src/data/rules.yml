@@ -1,0 +1,50 @@
+version: "3.1"
+
+rules:
+- rule: Say hello anytime the user says hello
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- rule: Say goodbye anytime the user says goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Answer bot challenge
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- rule: Explain the project
+  steps:
+  - intent: ask_about_project
+  - action: utter_project_info
+
+
+
+- rule: Respond to professor query
+  steps:
+  - intent: ask_professor
+  - action: utter_professor
+
+- rule: Respond to course query
+  steps:
+  - intent: ask_course_details
+  - action: utter_course_details
+
+- rule: Respond to university query
+  steps:
+  - intent: ask_university
+  - action: utter_university
+
+- rule: Respond to creator query
+  steps:
+  - intent: ask_creator
+  - action: utter_creator
+
+  
+- rule: Handle unknown inputs
+  steps:
+  - intent: nlu_fallback
+  - action: utter_default

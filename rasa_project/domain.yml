@@ -1,0 +1,19 @@
+version: "2.0"
+
+intents:
+  - greet
+  - goodbye
+  - ask_faq
+  - book_appointment
+
+responses:
+  utter_greet:
+    - text: "Hello! How can I help you?"
+  utter_goodbye:
+    - text: "Goodbye! Have a great day."
+  utter_ask_appointment:
+    - text: "Sure — when would you like the appointment?"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

@@ -1,0 +1,43 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - bot_challenge
+  - ask_professor
+  - ask_course_details
+  - ask_university
+  - ask_creator
+  - ask_about_project  # Added this intent
+
+responses:
+  utter_greet:
+  - text: "Hello! I am ready to help. What do you need?"
+
+  utter_goodbye:
+  - text: "Goodbye! Have a great day."
+
+  utter_iamabot:
+  - text: "I am a bot, built with Rasa."
+
+  utter_professor:
+  - text: "Your professor for this course is Mouhamad Saade."
+
+  utter_course_details:
+  - text: "The course name is NLP and the code is CSCI372."
+
+  utter_university:
+  - text: "You are studying at Lebanese International University (LIU)."
+
+  utter_creator:
+  - text: "I was created by Abdelkader Khanji and Abdallah Laalaa."
+
+  utter_project_info: # Added this response
+  - text: "This is a chatbot project for my NLP course (CSCI372). It uses a clean architecture with Rasa and Python!"
+
+  utter_default: # Added this response for your fallback
+  - text: "I'm sorry, I'm not sure I understand that. Can you try asking about the course, professor, or uni?"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

@@ -1,0 +1,12 @@
+[
+    {
+        "question": "How do I reset my password?",
+        "question_normalized": "how do i reset my password",
+        "answer": "To reset your password, go to Settings -> Account -> Reset Password and follow the instructions."
+    },
+    {
+        "question": "What are your support hours?",
+        "question_normalized": "what are your support hours",
+        "answer": "Our support team is available Monday-Friday 9am-5pm (UTC)."
+    }
+]

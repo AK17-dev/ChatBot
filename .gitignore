@@ -1,0 +1,13 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Rasa Data & Models
+.rasa/
+models/
+
+# Python Cache
+__pycache__/
+
+# Logs
+*.log

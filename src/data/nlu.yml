@@ -1,0 +1,53 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+
+- intent: ask_professor
+  examples: |
+    - who is the professor?
+    - who teaches this course?
+    - what is the prof name?
+    - who is Mouhamad Saade?
+
+- intent: ask_course_details
+  examples: |
+    - what is the course name?
+    - what is the course code?
+    - tell me about CSCI372
+    - what is NLP?
+
+- intent: ask_university
+  examples: |
+    - what is the name of my uni?
+    - where do I study?
+    - tell me about LIU
+    - Lebanese International University
+
+- intent: ask_creator
+  examples: |
+    - who made you?
+    - who created this bot?
+    - who are Abdelkader and Abdallah?
