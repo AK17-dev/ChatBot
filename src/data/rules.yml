@@ -43,6 +43,56 @@ rules:
   - intent: ask_creator
   - action: utter_creator
 
+- rule: Respond to how are you query
+  steps:
+  - intent: ask_how_are_you
+  - action: utter_how_are_you
+
+- rule: Respond with a joke
+  steps:
+  - intent: tell_joke
+  - action: utter_joke
+
+- rule: Respond to weather query
+  steps:
+  - intent: ask_weather
+  - action: utter_weather
+
+- rule: Respond to insult
+  steps:
+  - intent: handle_insult
+  - action: utter_insult
+
+- rule: Respond to time query
+  steps:
+  - intent: ask_time
+  - action: utter_time
+
+- rule: Respond to help query
+  steps:
+  - intent: ask_help
+  - action: utter_help
+
+- rule: Respond to thanks
+  steps:
+  - intent: thank_bot
+  - action: utter_thanks
+
+- rule: Respond to technologies query
+  steps:
+  - intent: ask_technologies
+  - action: utter_technologies
+
+- rule: Respond to clean architecture query
+  steps:
+  - intent: ask_clean_architecture
+  - action: utter_clean_architecture
+
+- rule: Respond to strategy pattern query
+  steps:
+  - intent: ask_strategy_pattern
+  - action: utter_strategy_pattern
+
   
 - rule: Handle unknown inputs
   steps:

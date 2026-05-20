@@ -12,9 +12,9 @@ nlu:
 
 - intent: goodbye
   examples: |
-    - cu
-    - good by
-    - cee you later
+    - su
+    - good bye
+    - see you later
     - good night
     - bye
     - goodbye
@@ -51,3 +51,82 @@ nlu:
     - who made you?
     - who created this bot?
     - who are Abdelkader and Abdallah?
+
+- intent: ask_how_are_you
+  examples: |
+    - how are you?
+    - how are you doing today?
+    - what's up?
+    - how is your day going?
+    - are you doing well?
+
+- intent: tell_joke
+  examples: |
+    - tell me a joke
+    - make me laugh
+    - do you know any jokes?
+    - say something funny
+    - tell me something hilarious
+
+- intent: ask_weather
+  examples: |
+    - what is the weather like today?
+    - is it raining outside?
+    - how hot is it?
+    - do I need an umbrella?
+    - what is the forecast?
+
+- intent: handle_insult
+  examples: |
+    - you are stupid
+    - you are a terrible bot
+    - you suck
+    - you are useless
+    - dumb bot
+
+- intent: ask_time
+  examples: |
+    - what time is it?
+    - do you have the time?
+    - what is the current time?
+    - tell me the time please
+
+- intent: ask_help
+  examples: |
+    - what can you help me with?
+    - what can I ask you?
+    - help me
+    - show me what you can do
+    - what questions can you answer?
+
+- intent: thank_bot
+  examples: |
+    - thank you
+    - thanks
+    - thank you so much
+    - thanks for your help
+    - I appreciate it
+
+- intent: ask_technologies
+  examples: |
+    - what technologies does this project use?
+    - what tools are used in this chatbot?
+    - is this built with Rasa?
+    - does the project use NLTK?
+    - what is the tech stack?
+
+- intent: ask_clean_architecture
+  examples: |
+    - what is clean architecture?
+    - why does this project use clean architecture?
+    - explain clean architecture
+    - how is the project organized?
+    - what is the architecture of this chatbot?
+
+- intent: ask_strategy_pattern
+  examples: |
+    - what is the strategy pattern?
+    - why use the strategy pattern?
+    - explain the strategy pattern
+    - how does the chatbot choose a strategy?
+    - what are chatbot strategies?

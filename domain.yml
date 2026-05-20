@@ -9,6 +9,16 @@ intents:
   - ask_university
   - ask_creator
   - ask_about_project  # Added this intent
+  - ask_how_are_you
+  - tell_joke
+  - ask_weather
+  - handle_insult
+  - ask_time
+  - ask_help
+  - thank_bot
+  - ask_technologies
+  - ask_clean_architecture
+  - ask_strategy_pattern
 
 responses:
   utter_greet:
@@ -34,6 +44,36 @@ responses:
 
   utter_project_info: # Added this response
   - text: "This is a chatbot project for my NLP course (CSCI372). It uses a clean architecture with Rasa and Python!"
+
+  utter_how_are_you:
+  - text: "I'm doing well and ready to help you with CSCI372."
+
+  utter_joke:
+  - text: "Why did the chatbot pass the NLP course? Because it had great intent!"
+
+  utter_weather:
+  - text: "I can't check live weather yet, but you can ask me about the NLP course, professor, or university."
+
+  utter_insult:
+  - text: "I understand you're frustrated. I'm here to help if you want to ask another question."
+
+  utter_time:
+  - text: "I can't check the live time yet, but your device should show the current time."
+
+  utter_help:
+  - text: "You can ask me about CSCI372, NLP, Professor Mouhamad Saade, LIU, the project creators, or how this chatbot is built."
+
+  utter_thanks:
+  - text: "You're welcome. I'm happy to help."
+
+  utter_technologies:
+  - text: "This project uses Python, Rasa, NLTK, ChatterBot, Clean Architecture, and the Strategy Pattern."
+
+  utter_clean_architecture:
+  - text: "Clean Architecture keeps the chatbot organized by separating controllers, strategies, data, and external tools."
+
+  utter_strategy_pattern:
+  - text: "The Strategy Pattern lets the chatbot switch between different response methods, such as FAQ rules, Rasa, NLTK preprocessing, and ChatterBot."
 
   utter_default: # Added this response for your fallback
   - text: "I'm sorry, I'm not sure I understand that. Can you try asking about the course, professor, or uni?"
